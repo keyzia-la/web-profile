@@ -1,0 +1,251 @@
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+html {
+
+  scroll-behavior: smooth;
+}
+
+body {
+
+  font-family: sans-serif;
+
+  padding-top: 70px;
+   background-image: url('https://i.pinimg.com/1200x/dd/17/6b/dd176b9b0846ff3e0e12e5e51dc2c769.jpg'); /* ganti dengan URL gambarmu */
+  background-size: cover;        /* agar gambar menutupi seluruh area */
+  background-position: center;   /* posisi di tengah */
+  background-repeat: no-repeat;  /* supaya gambar tidak berulang */
+  
+}
+
+/* Navbar */
+
+.navbar {
+
+  background-color: grey;
+
+  width: 100%;
+
+  height: 60px;
+
+  color: black;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 0 20px;
+
+  position: fixed;
+
+  top: 0;
+
+  z-index: 1000;
+
+}
+
+.navlink {
+
+  display: flex;
+
+  gap: 20px;
+
+  list-style-type: none;
+
+}
+
+.navlink a {
+
+  text-decoration: none;
+
+  color: black;
+
+  font-weight: bold;
+}
+ .navlink li a:hover {
+  color: white;
+  border-radius: 5px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.hero-section {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 70vh;
+
+  margin-bottom: 50px;
+
+}
+
+.hero-section img {
+
+  width: 200px;
+
+  height: auto;
+
+  object-fit: contain;
+  border-radius: 200px;
+  padding: 7px;
+   border: 5px solid transparent;
+}
+
+img {
+  display: block; /* agar lebih rapi */
+  max-width: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.1) rotate(5deg);
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgb(0, 0, 0, 0.3); /* bayangan saat hover */
+}
+
+
+.mt-3 {
+
+  margin-top: 20px;
+
+  font-size: 28px;
+
+  text-align: center;
+
+}
+
+h2 {
+
+  font-size: 20px;
+  color: black;
+
+  font-weight: bold;
+
+  text-align: center;
+
+  margin-bottom: 40px;
+
+}
+/* Konten */
+
+.content-section {
+
+  padding: 60px 30px;
+
+  margin-bottom: 50px;
+
+  border-top: 1px solid #ddd;
+
+}
+
+#prestasi {
+  padding: 20px;
+  text-align: center;
+  color: black;
+}
+
+.content-section h3 {
+
+  font-size: 24px;
+
+  margin-bottom: 20px;
+
+  font-weight: bold;
+
+}
+
+.content-section p {
+
+  margin-bottom: 12px;
+
+  font-size: 17px;
+
+}
+
+#galeri {
+  padding: 20px;
+  text-align: center;
+  color: black;
+}
+
+.galeri-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.galeri-container img {
+ width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galeri-container img:hover {
+  transform: scale(1.1) rotate(2deg);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  cursor: pointer;
+}
+
+#tentang {
+  color: black;
+  display: flex;
+  justify-content: center;
+}
+
+.biodata-card {
+  background-color: black;
+  width: 400px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.contact-card {
+  background-color: grey;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  max-width: 400px;
+  margin: 20px auto;
+  text-align: left;
+  font-family: sans-serif;
+}
+
+.biodata-card, .contact-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek saat hover */
+.biodata-card:hover,
+.contact-card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  cursor: pointer;
+}
+
+
+.biodata-card {
+  background-color: grey;
+  width: 400px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  margin: 0 auto; /* Ini membuatnya berada di tengah */
+  text-align: left;
+}
